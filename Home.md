@@ -10,7 +10,7 @@
 * [System Architecture](https://github.com/codestates-seb/seb43_main_019/wiki/System-Architecture)
 ***
 ### 🔒 Rules
-* [팀 노션 페이지](https://www.notion.so/codestates/325ae4151060486bb7825f8d6e3ce8e6)
+* [팀 노션 페이지](https://glowing-square-e84.notion.site/MOST-a193863e0d48447eb852ca003fc71d46)
 * [팀 규칙](https://github.com/codestates-seb/seb43_main_019/wiki/%F0%9F%94%92-Rules)
 * [깃 컨벤션](https://github.com/codestates-seb/seb43_main_019/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [코드 컨벤션](https://github.com/codestates-seb/seb43_main_019/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
