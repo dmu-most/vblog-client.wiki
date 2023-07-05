@@ -7,7 +7,7 @@
 * [ERD](https://github.com/codestates-seb/seb43_main_019/wiki/ERD)
 * [Figma](https://www.figma.com/file/30hf7YvVqFYe4ru5Xn5xn5/Most?type=design&node-id=1-33&mode=design&t=msYP5nhHp3pfdXlK-0)
 * [API 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/API-명세서)
-* [System Architecture](https://github.com/codestates-seb/seb43_main_019/wiki/System-Architecture)
+* [System Architecture](https://github.com/dmu-most/vblog-client/wiki/System-Architecture)
 ***
 ### 🔒 Rules
 * [팀 노션 페이지](https://glowing-square-e84.notion.site/MOST-a193863e0d48447eb852ca003fc71d46)
