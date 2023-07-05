@@ -1,5 +1,7 @@
-# Wiki 목차 및 바로가기
+# 팀 MOST 개발 계획서📁
+<br><br>
 ### 📄 Project Specification
+<br>
 * [사용자 요구사항 정의서](https://github.com/dmu-most/vblog-client/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [User Flow](https://github.com/dmu-most/vblog-client/wiki/User-Flow)
 * [화면 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%ED%99%94%EB%A9%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
@@ -10,5 +12,6 @@
 * [System Architecture](https://github.com/dmu-most/vblog-client/wiki/System-Architecture)
 ***
 ### 🔒 Rules
+<br>
 * [팀 노션 페이지](https://glowing-square-e84.notion.site/MOST-a193863e0d48447eb852ca003fc71d46)
 * [깃 컨벤션](https://github.com/dmu-most/vblog-client/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
