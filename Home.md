@@ -1,6 +1,6 @@
 # Wiki 목차 및 바로가기
 ### 📄 Project Specification
-* [사용자 요구사항 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
+* [사용자 요구사항 정의서](https://github.com/dmu-most/vblog-client/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [User Flow](https://github.com/codestates-seb/seb43_main_019/wiki/User-Flow)
 * [화면 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%ED%99%94%EB%A9%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [테이블 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/테이블-명세서)
