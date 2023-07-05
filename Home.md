@@ -6,7 +6,7 @@
 * [테이블 명세서](https://github.com/dmu-most/vblog-client/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
 * [ERD](https://github.com/dmu-most/vblog-client/wiki/ERD)
 * [Figma](https://www.figma.com/file/30hf7YvVqFYe4ru5Xn5xn5/Most?type=design&node-id=1-33&mode=design&t=msYP5nhHp3pfdXlK-0)
-* [API 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/API-명세서)
+* [API 명세서](https://github.com/dmu-most/vblog-client/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 * [System Architecture](https://github.com/dmu-most/vblog-client/wiki/System-Architecture)
 ***
 ### 🔒 Rules
